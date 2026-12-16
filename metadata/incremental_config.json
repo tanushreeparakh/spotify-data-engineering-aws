@@ -1,0 +1,19 @@
+
+{
+    "dimuser": {
+        "timestamp_column": "updated_at",
+        "primary_key": "user_id"
+    },
+    "dimartist": {
+        "timestamp_column": "updated_at",
+        "primary_key": "artist_id"
+    },
+    "dimtrack": {
+        "timestamp_column": "updated_at",
+        "primary_key": "track_id"
+    },
+    "factstream": {
+        "timestamp_column": "stream_timestamp",
+        "primary_key": "stream_id"
+    }
+}

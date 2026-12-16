@@ -1,0 +1,43 @@
+
+{
+    "pipeline_name": "Spotify_Data_Pipeline",
+    "source": "PostgreSQL",
+    "destination": "AWS S3",
+    "tables": [
+        {
+            "name": "dimuser",
+            "primary_key": "user_id",
+            "watermark_column": "updated_at",
+            "load_type": "incremental",
+            "enabled": true
+        },
+        {
+            "name": "dimartist",
+            "primary_key": "artist_id",
+            "watermark_column": "updated_at",
+            "load_type": "incremental",
+            "enabled": true
+        },
+        {
+            "name": "dimtrack",
+            "primary_key": "track_id",
+            "watermark_column": "updated_at",
+            "load_type": "incremental",
+            "enabled": true
+        },
+        {
+            "name": "factstream",
+            "primary_key": "stream_id",
+            "watermark_column": "stream_timestamp",
+            "load_type": "incremental",
+            "enabled": true
+        },
+        {
+            "name": "dimdate",
+            "primary_key": "date_key",
+            "watermark_column": null,
+            "load_type": "full",
+            "enabled": true
+        }
+    ]
+}

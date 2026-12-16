@@ -1,0 +1,31 @@
+
+name: Spotify Data Pipeline CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check Python syntax
+        run: python -m compileall -q .
+
+      - name: Validate JSON configuration
+        run: |
+          python -c "import json; json.load(open('metadata/pipeline_config.json')); json.load(open('metadata/incremental_config.json')); json.load(open('metadata/watermarks/watermark.json'))"
+
+      - name: CI validation successful
+        run: echo "Spotify pipeline validation passed!"

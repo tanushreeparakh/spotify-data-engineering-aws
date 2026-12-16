@@ -1,0 +1,366 @@
+country,subscription_type,total_users,total_streams,total_listen_duration
+Afghanistan,Family,1,2.0,321.0
+Afghanistan,Premium,2,5.0,649.0
+Albania,Premium,1,1.0,17.0
+American Samoa,Family,1,3.0,279.0
+American Samoa,Free,1,2.0,276.0
+American Samoa,Premium,2,2.0,173.0
+Andorra,Family,1,0.0,0.0
+Angola,Family,1,5.0,842.0
+Angola,Premium,2,4.0,452.0
+Anguilla,Family,2,3.0,481.0
+Anguilla,Free,1,1.0,145.0
+Antarctica (the territory South of 60 deg S),Premium,1,2.0,401.0
+Antigua and Barbuda,Family,2,3.0,109.0
+Antigua and Barbuda,Free,2,2.0,268.0
+Aruba,Premium,2,5.0,855.0
+Australia,Free,1,2.0,178.0
+Australia,Premium,4,6.0,831.0
+Azerbaijan,Family,1,2.0,117.0
+Azerbaijan,Free,3,3.0,254.0
+Azerbaijan,Premium,1,4.0,482.0
+Bahamas,Family,1,2.0,292.0
+Bahrain,Free,1,3.0,414.0
+Bahrain,Premium,2,3.0,360.0
+Bangladesh,Free,1,0.0,0.0
+Bangladesh,Premium,1,2.0,363.0
+Barbados,Family,2,1.0,58.0
+Barbados,Free,1,2.0,399.0
+Barbados,Premium,1,2.0,191.0
+Belarus,Free,1,6.0,599.0
+Belgium,Family,1,0.0,0.0
+Belgium,Premium,2,4.0,545.0
+Belize,Premium,1,1.0,30.0
+Benin,Family,3,5.0,487.0
+Benin,Free,1,3.0,318.0
+Bermuda,Family,1,2.0,41.0
+Bhutan,Premium,1,5.0,544.0
+Bolivia,Family,3,8.0,1429.0
+Bolivia,Free,1,4.0,574.0
+Bolivia,Premium,1,4.0,509.0
+Bosnia and Herzegovina,Family,2,5.0,662.0
+Bosnia and Herzegovina,Free,1,4.0,351.0
+Bosnia and Herzegovina,Premium,1,3.0,429.0
+Botswana,Free,1,2.0,138.0
+Bouvet Island (Bouvetoya),Free,1,0.0,0.0
+Bouvet Island (Bouvetoya),Premium,2,8.0,1123.0
+Brazil,Family,1,3.0,462.0
+Brazil,Free,2,4.0,313.0
+Brazil,Premium,1,1.0,101.0
+British Indian Ocean Territory (Chagos Archipelago),Family,1,1.0,288.0
+British Indian Ocean Territory (Chagos Archipelago),Premium,1,3.0,514.0
+British Virgin Islands,Family,1,4.0,534.0
+British Virgin Islands,Free,1,6.0,634.0
+British Virgin Islands,Premium,1,2.0,322.0
+Brunei Darussalam,Family,2,3.0,170.0
+Brunei Darussalam,Free,4,4.0,508.0
+Bulgaria,Family,2,5.0,695.0
+Bulgaria,Premium,1,2.0,202.0
+Burkina Faso,Family,1,1.0,98.0
+Burundi,Family,1,3.0,404.0
+Burundi,Free,1,2.0,336.0
+Burundi,Premium,1,3.0,523.0
+Cambodia,Family,1,4.0,408.0
+Cambodia,Free,1,0.0,0.0
+Cameroon,Premium,2,2.0,313.0
+Canada,Free,2,2.0,426.0
+Cayman Islands,Premium,1,0.0,0.0
+Central African Republic,Family,1,2.0,102.0
+Central African Republic,Free,1,3.0,273.0
+Central African Republic,Premium,1,4.0,276.0
+Chad,Family,1,2.0,215.0
+Chad,Premium,1,2.0,353.0
+Chile,Family,1,2.0,77.0
+Chile,Free,1,2.0,122.0
+Chile,Premium,2,4.0,484.0
+China,Family,1,4.0,273.0
+China,Free,2,0.0,0.0
+China,Premium,1,1.0,63.0
+Christmas Island,Free,2,6.0,907.0
+Christmas Island,Premium,1,0.0,0.0
+Cocos (Keeling) Islands,Free,1,1.0,166.0
+Colombia,Free,1,4.0,429.0
+Colombia,Premium,1,1.0,66.0
+Comoros,Premium,1,0.0,0.0
+Congo,Family,1,5.0,298.0
+Congo,Free,1,2.0,168.0
+Cook Islands,Free,3,7.0,1266.0
+Cook Islands,Premium,1,1.0,141.0
+Cote d'Ivoire,Family,1,0.0,0.0
+Cote d'Ivoire,Free,2,7.0,629.0
+Croatia,Family,2,2.0,59.0
+Croatia,Free,2,6.0,491.0
+Croatia,Premium,1,3.0,355.0
+Cuba,Family,1,1.0,125.0
+Cyprus,Family,2,7.0,510.0
+Cyprus,Free,2,2.0,108.0
+Cyprus,Premium,1,4.0,332.0
+Czech Republic,Free,1,0.0,0.0
+Czech Republic,Premium,2,2.0,182.0
+Djibouti,Free,2,3.0,303.0
+Dominica,Free,3,4.0,495.0
+Dominica,Premium,1,2.0,235.0
+Dominican Republic,Family,1,5.0,224.0
+Dominican Republic,Free,2,3.0,645.0
+Ecuador,Family,2,4.0,430.0
+Egypt,Family,1,2.0,201.0
+Egypt,Premium,1,2.0,247.0
+El Salvador,Family,2,5.0,663.0
+El Salvador,Premium,1,2.0,107.0
+Equatorial Guinea,Free,1,1.0,148.0
+Eritrea,Family,1,0.0,0.0
+Eritrea,Free,1,0.0,0.0
+Eritrea,Premium,1,1.0,120.0
+Ethiopia,Free,2,2.0,329.0
+Falkland Islands (Malvinas),Family,1,5.0,645.0
+Faroe Islands,Premium,1,3.0,196.0
+Finland,Free,1,5.0,602.0
+France,Family,1,4.0,448.0
+France,Free,1,3.0,421.0
+French Guiana,Free,2,2.0,373.0
+French Polynesia,Premium,1,1.0,176.0
+French Southern Territories,Premium,1,3.0,384.0
+Gabon,Family,2,5.0,236.0
+Gabon,Free,1,1.0,61.0
+Gabon,Premium,3,7.0,749.0
+Gambia,Premium,2,3.0,288.0
+Georgia,Family,2,4.0,367.0
+Georgia,Premium,1,2.0,328.0
+Ghana,Family,1,1.0,61.0
+Ghana,Free,1,2.0,537.0
+Ghana,Premium,1,3.0,105.0
+Gibraltar,Free,1,2.0,138.0
+Gibraltar,Premium,1,0.0,0.0
+Greece,Family,1,2.0,258.0
+Greece,Free,2,3.0,328.0
+Grenada,Family,2,3.0,402.0
+Guadeloupe,Family,1,2.0,351.0
+Guadeloupe,Free,3,6.0,1002.0
+Guam,Family,1,1.0,310.0
+Guatemala,Family,1,1.0,94.0
+Guatemala,Premium,1,1.0,120.0
+Guernsey,Free,1,2.0,316.0
+Guernsey,Premium,1,2.0,163.0
+Guinea,Family,1,2.0,265.0
+Guinea-Bissau,Family,1,5.0,624.0
+Guyana,Family,1,4.0,323.0
+Guyana,Free,1,1.0,150.0
+Haiti,Family,1,1.0,95.0
+Haiti,Free,1,2.0,363.0
+Heard Island and McDonald Islands,Family,1,2.0,69.0
+Heard Island and McDonald Islands,Free,2,3.0,254.0
+Holy See (Vatican City State),Family,1,3.0,479.0
+Holy See (Vatican City State),Free,1,7.0,697.0
+Honduras,Family,1,2.0,306.0
+Hong Kong,Family,1,4.0,697.0
+Hungary,Family,1,0.0,0.0
+Hungary,Free,1,3.0,131.0
+Iceland,Family,1,1.0,39.0
+Iceland,Free,2,6.0,1036.0
+India,Free,1,0.0,0.0
+India,Premium,1,0.0,0.0
+Indonesia,Family,1,3.0,465.0
+Indonesia,Premium,2,4.0,584.0
+Iran,Family,1,3.0,150.0
+Iran,Free,1,0.0,0.0
+Iraq,Premium,2,5.0,448.0
+Ireland,Family,1,2.0,236.0
+Isle of Man,Free,2,5.0,468.0
+Isle of Man,Premium,2,8.0,515.0
+Israel,Family,1,3.0,221.0
+Israel,Free,1,2.0,350.0
+Italy,Free,1,0.0,0.0
+Italy,Premium,1,6.0,789.0
+Jamaica,Family,1,1.0,27.0
+Jamaica,Free,1,3.0,121.0
+Japan,Family,2,1.0,100.0
+Japan,Free,1,3.0,263.0
+Jersey,Free,2,7.0,825.0
+Jersey,Premium,1,1.0,119.0
+Jordan,Family,1,1.0,83.0
+Jordan,Premium,1,3.0,529.0
+Kazakhstan,Free,2,3.0,175.0
+Kazakhstan,Premium,2,3.0,402.0
+Kenya,Premium,1,1.0,155.0
+Kiribati,Premium,1,6.0,852.0
+Korea,Free,1,1.0,209.0
+Korea,Premium,1,6.0,583.0
+Kuwait,Premium,1,3.0,394.0
+Kyrgyz Republic,Premium,2,9.0,834.0
+Lao People's Democratic Republic,Family,1,3.0,401.0
+Lao People's Democratic Republic,Free,2,3.0,221.0
+Lebanon,Premium,1,1.0,280.0
+Lesotho,Family,1,4.0,252.0
+Lesotho,Free,1,1.0,139.0
+Liberia,Family,1,2.0,311.0
+Libyan Arab Jamahiriya,Family,2,2.0,446.0
+Libyan Arab Jamahiriya,Free,2,5.0,378.0
+Liechtenstein,Family,1,2.0,212.0
+Liechtenstein,Free,2,1.0,42.0
+Lithuania,Family,3,2.0,354.0
+Luxembourg,Family,1,2.0,138.0
+Macao,Family,1,1.0,201.0
+Macao,Free,2,3.0,251.0
+Macao,Premium,1,2.0,220.0
+Madagascar,Free,1,0.0,0.0
+Malawi,Family,1,2.0,354.0
+Malawi,Free,1,1.0,64.0
+Malaysia,Family,2,6.0,675.0
+Malaysia,Premium,2,5.0,441.0
+Maldives,Family,2,3.0,497.0
+Maldives,Free,1,2.0,73.0
+Maldives,Premium,3,9.0,968.0
+Mali,Family,1,5.0,997.0
+Mali,Free,1,0.0,0.0
+Malta,Family,2,7.0,655.0
+Marshall Islands,Family,1,1.0,49.0
+Marshall Islands,Free,1,3.0,268.0
+Martinique,Premium,1,6.0,678.0
+Mauritania,Premium,1,3.0,204.0
+Mauritius,Premium,1,2.0,226.0
+Mayotte,Premium,1,2.0,227.0
+Mexico,Family,1,5.0,634.0
+Micronesia,Free,1,3.0,239.0
+Micronesia,Premium,1,1.0,194.0
+Moldova,Family,1,1.0,76.0
+Moldova,Free,2,3.0,408.0
+Monaco,Family,1,1.0,133.0
+Monaco,Free,1,2.0,317.0
+Montserrat,Family,2,5.0,447.0
+Montserrat,Free,1,2.0,225.0
+Montserrat,Premium,1,1.0,27.0
+Morocco,Free,1,2.0,252.0
+Morocco,Premium,1,1.0,330.0
+Mozambique,Premium,1,2.0,307.0
+Myanmar,Premium,1,1.0,78.0
+Namibia,Free,3,5.0,691.0
+Nepal,Family,3,6.0,652.0
+Nepal,Free,3,4.0,641.0
+Netherlands,Free,1,2.0,387.0
+Netherlands,Premium,2,4.0,382.0
+New Zealand,Family,2,5.0,745.0
+New Zealand,Free,1,0.0,0.0
+Nicaragua,Family,2,7.0,785.0
+Nicaragua,Premium,1,2.0,378.0
+Niger,Premium,1,3.0,675.0
+Nigeria,Family,1,4.0,517.0
+Nigeria,Free,1,1.0,15.0
+Nigeria,Premium,1,1.0,174.0
+Niue,Family,3,2.0,205.0
+Niue,Premium,1,2.0,82.0
+Norfolk Island,Family,1,3.0,275.0
+Norfolk Island,Premium,2,1.0,176.0
+North Macedonia,Free,1,3.0,400.0
+Northern Mariana Islands,Premium,1,3.0,288.0
+Norway,Family,2,4.0,627.0
+Oman,Family,1,1.0,65.0
+Pakistan,Family,1,1.0,56.0
+Pakistan,Free,1,2.0,157.0
+Pakistan,Premium,1,1.0,78.0
+Palau,Family,2,4.0,573.0
+Palestinian Territory,Family,2,4.0,600.0
+Papua New Guinea,Free,1,1.0,86.0
+Papua New Guinea,Premium,1,1.0,88.0
+Paraguay,Family,1,0.0,0.0
+Peru,Free,1,0.0,0.0
+Pitcairn Islands,Family,1,1.0,38.0
+Pitcairn Islands,Free,2,2.0,382.0
+Poland,Free,2,1.0,139.0
+Poland,Premium,2,2.0,116.0
+Portugal,Family,1,0.0,0.0
+Portugal,Free,1,2.0,133.0
+Puerto Rico,Premium,1,2.0,120.0
+Qatar,Free,1,2.0,353.0
+Qatar,Premium,2,2.0,226.0
+Reunion,Premium,3,3.0,571.0
+Romania,Family,1,1.0,49.0
+Romania,Free,2,4.0,304.0
+Romania,Premium,1,4.0,411.0
+Russian Federation,Premium,2,4.0,581.0
+Rwanda,Premium,2,1.0,215.0
+Saint Helena,Family,1,6.0,326.0
+Saint Helena,Free,2,3.0,541.0
+Saint Kitts and Nevis,Family,1,4.0,427.0
+Saint Kitts and Nevis,Free,1,2.0,163.0
+Saint Martin,Free,2,2.0,248.0
+Saint Martin,Premium,1,3.0,312.0
+Saint Pierre and Miquelon,Free,2,6.0,485.0
+Saint Pierre and Miquelon,Premium,1,6.0,479.0
+Saint Vincent and the Grenadines,Family,2,2.0,139.0
+Saint Vincent and the Grenadines,Free,2,4.0,378.0
+Samoa,Family,1,1.0,40.0
+Samoa,Premium,1,2.0,401.0
+Sao Tome and Principe,Family,2,5.0,462.0
+Saudi Arabia,Free,1,3.0,348.0
+Saudi Arabia,Premium,2,4.0,717.0
+Senegal,Free,3,3.0,450.0
+Serbia,Free,1,2.0,244.0
+Seychelles,Family,1,1.0,107.0
+Seychelles,Free,2,6.0,870.0
+Sierra Leone,Family,3,5.0,716.0
+Sierra Leone,Free,1,3.0,337.0
+Slovakia (Slovak Republic),Family,1,7.0,916.0
+Slovakia (Slovak Republic),Premium,1,2.0,308.0
+Slovenia,Free,1,4.0,573.0
+South Africa,Family,1,3.0,214.0
+South Africa,Free,1,0.0,0.0
+Spain,Free,1,1.0,77.0
+Spain,Premium,1,0.0,0.0
+Sudan,Family,1,0.0,0.0
+Suriname,Free,2,7.0,774.0
+Suriname,Premium,1,2.0,128.0
+Svalbard & Jan Mayen Islands,Free,2,1.0,258.0
+Svalbard & Jan Mayen Islands,Premium,1,2.0,304.0
+Swaziland,Family,1,2.0,187.0
+Swaziland,Free,2,5.0,468.0
+Swaziland,Premium,1,0.0,0.0
+Sweden,Family,1,5.0,408.0
+Switzerland,Premium,1,2.0,106.0
+Syrian Arab Republic,Free,1,0.0,0.0
+Syrian Arab Republic,Premium,1,3.0,651.0
+Taiwan,Family,2,3.0,748.0
+Taiwan,Free,1,1.0,75.0
+Taiwan,Premium,2,5.0,682.0
+Tajikistan,Free,1,2.0,361.0
+Tanzania,Premium,1,2.0,66.0
+Timor-Leste,Family,1,0.0,0.0
+Timor-Leste,Free,1,3.0,371.0
+Timor-Leste,Premium,1,3.0,347.0
+Togo,Premium,1,5.0,427.0
+Tokelau,Family,1,2.0,130.0
+Tokelau,Free,1,2.0,300.0
+Tokelau,Premium,1,5.0,575.0
+Tonga,Free,1,3.0,477.0
+Tonga,Premium,3,10.0,1330.0
+Trinidad and Tobago,Premium,2,3.0,306.0
+Turkey,Family,1,1.0,68.0
+Turkey,Free,1,4.0,456.0
+Turkmenistan,Family,1,3.0,324.0
+Turks and Caicos Islands,Free,2,5.0,629.0
+Tuvalu,Free,1,2.0,295.0
+Tuvalu,Premium,2,3.0,310.0
+Uganda,Free,2,7.0,971.0
+Uganda,Premium,1,1.0,148.0
+Ukraine,Free,2,3.0,479.0
+Ukraine,Premium,1,2.0,108.0
+United Arab Emirates,Family,2,3.0,230.0
+United Arab Emirates,Free,1,0.0,0.0
+United Arab Emirates,Premium,1,0.0,0.0
+United Kingdom,Premium,1,0.0,0.0
+United States Minor Outlying Islands,Premium,1,0.0,0.0
+United States Virgin Islands,Free,2,11.0,1406.0
+United States of America,Family,1,1.0,111.0
+United States of America,Free,1,2.0,102.0
+United States of America,Premium,2,3.0,369.0
+Uruguay,Free,1,2.0,231.0
+Uzbekistan,Free,1,4.0,455.0
+Uzbekistan,Premium,1,2.0,575.0
+Vanuatu,Family,2,1.0,72.0
+Vanuatu,Free,1,0.0,0.0
+Venezuela,Family,1,1.0,73.0
+Venezuela,Free,1,1.0,127.0
+Vietnam,Premium,1,0.0,0.0
+Western Sahara,Free,1,2.0,245.0
+Western Sahara,Premium,1,1.0,189.0
+Zambia,Family,1,2.0,403.0
+Zimbabwe,Family,1,4.0,339.0
