@@ -1,0 +1,34 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials and environment variables
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+
+# IDE
+.vscode/
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# Backups and original Azure reference
+backup_before_incremental/
+Spotify-End-To-End-Azure-Data-Engineering-Project--main/
+
+# Database backups
+*.dump
+*.bak
+spark_check.py
